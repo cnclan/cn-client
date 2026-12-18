@@ -67,6 +67,11 @@
   .cn-term-quickteam button { min-height: 44px; }
   .cn-term-replay-pub { min-height: 44px; }
 }
+/* CN 设置「对讲机自动吸附隐藏」：贴边 2 秒后缩进边缘，只留一条（宽度由脚本按当前大小算进 --cn-dock-shift）；鼠标移上去或点一下恢复。默认不开，上面两条无效规则保持原样。 */
+.cn-term-walkie.edge-dock.docked-left { transform: translateX(calc(-1 * var(--cn-dock-shift, 0px))) scale(var(--cn-term-scale, 1)); }
+.cn-term-walkie.edge-dock.docked-right { transform: translateX(var(--cn-dock-shift, 0px)) scale(var(--cn-term-scale, 1)); }
+/* CN 设置「对局中隐藏对讲机」：对局中整体不显示（自动开局/指挥/工具故障时脚本会摘掉这个类） */
+.cn-term-walkie.match-hidden { display: none; }
 .cn-term-walkie.hidden, .cn-term-panel.hidden, .cn-term-badge.hidden,
 .cn-term-tb.hidden, .cn-term-rooms.hidden, .cn-term-tools.hidden,
 .cn-term-roommeta.hidden { display: none; }
